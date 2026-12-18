@@ -15,7 +15,7 @@ export default function MovieRow({ title, movies }: MovieRowProps) {
     function scrollRow(direction: "left" | "right") {
         if (!rowRef.current) return;
 
-        const distance = rowRef.current.clientWidth * 0.8;
+        const distance = rowRef.current.clientWidth * 0.85;
         rowRef.current.scrollBy({
             left: direction === "right" ? distance : -distance,
             behavior: "smooth"
